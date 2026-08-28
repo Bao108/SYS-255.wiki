@@ -19,6 +19,9 @@
 
 - [Windows Client wks01 (AD)](https://github.com/Bao108/SYS-255/wiki/Windows-Client-wks01-(AD))
 
+### Tech Terms
+- [Tech Terms](https://github.com/Bao108/SYS-255/wiki/Tech-Terms)
+
 </details>
 
 ---
