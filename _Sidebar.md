@@ -1,4 +1,4 @@
-[Home](https://github.com/Bao108/SYS-255/wiki/SYS%E2%80%90255)
+[Tech Journal](https://github.com/Bao108/SYS-255/wiki/SYS%E2%80%90255)
 
 ---
 
