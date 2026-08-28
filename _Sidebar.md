@@ -15,7 +15,7 @@
 
 - [Network IPv4 configuration (wks01)](Network-IPv4-configuration-wks01)
 
-- [Windows Client - wks01 (AD)](Windows-Client---wks01-AD)
+- [Windows Client wks01 (AD)](Windows-Client---wks01-AD)
 
 </details>
 
