@@ -7,7 +7,7 @@
 
 ### Firewall
 
-- [FW (Pfsense) Terminal](FW-Pfsense-Terminal)
+- [FW (Pfsense) Terminal](https://github.com/Bao108/SYS-255/wiki/FW-Pfsense-Terminal)
 
 - [Pfsense GUI (fw01)](Pfsense-GUI-fw01)
 
