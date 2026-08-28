@@ -14,7 +14,7 @@ type: lusrmgr.msc
 Right click User folder -> new user
 ```
 ---
-### Assigning Users to a group
+### Assigning Users to a Group
 <img width="398" height="597" alt="Screenshot 2026-08-27 231019" src="https://github.com/user-attachments/assets/45dc691b-e9d0-4c38-b256-d143433a2b19" />
 
 ```text
