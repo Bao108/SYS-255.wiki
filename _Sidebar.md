@@ -43,6 +43,5 @@
 - Windows
 - Active Directory
 - Pfsense
-- LAN Networking
 
 ---
