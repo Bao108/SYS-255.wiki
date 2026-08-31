@@ -32,3 +32,17 @@ Authoritative Name Server: **Stores the original DNS records** for a specific do
 
 
 <img width="1694" height="878" alt="image" src="https://github.com/user-attachments/assets/8ce47349-e08a-451e-87dd-4dc54dcd3926" />
+
+### DNS - Record Types
+
+A - Address Record used to 'resolve' a name to an IPv4 address (most common record)
+
+CNAME - 
+
+AAAA - 
+
+PTR - 
+
+MX - 
+
+SRV - 
