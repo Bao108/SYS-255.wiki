@@ -35,9 +35,9 @@ Authoritative Name Server: **Stores the original DNS records** for a specific do
 
 ### DNS - Record Types
 
-A - Address Record used to 'resolve' a name to an IPv4 address (most common record)
+A - Address Record used to **resolve** a **name** to an **IPv4 address** (most common record)
 
-CNAME - 
+CNAME - Canonical Name Record to **alias** one name to another
 
 AAAA - 
 
