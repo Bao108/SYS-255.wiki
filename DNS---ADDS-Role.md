@@ -20,3 +20,7 @@ Select Active Directory Domain Services
 
 <img width="792" height="410" alt="image" src="https://github.com/user-attachments/assets/6a3e13d6-933c-4518-a09e-dc4b08237f7e" />
 
+
+---
+### Foward Lookup Zone
+
