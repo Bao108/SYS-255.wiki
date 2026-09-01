@@ -72,3 +72,11 @@ Settings -> Change Workgroup Name -> Change
 
 <img width="874" height="649" alt="image" src="https://github.com/user-attachments/assets/cadbcd8d-746d-4529-a9f5-73823aabed4c" />
 
+
+### Verify Computer added to Domain
+
+```text
+Active Directory Users and Computers -> domain -> Computers
+```
+<img width="539" height="190" alt="image" src="https://github.com/user-attachments/assets/d0eeea5c-e441-4c28-9778-e2eaa81a568b" />
+
