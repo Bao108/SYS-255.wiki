@@ -1,3 +1,5 @@
+### Changing Window's User password
+
 <img width="260" height="431" alt="image" src="https://github.com/user-attachments/assets/238d8a70-c6cc-4a33-906a-e543924a54f5" />
 
 ```text
@@ -14,7 +16,13 @@ Select Advanced options -> Command prompt
 ```
 
 ### CMD command
+<img width="481" height="73" alt="image" src="https://github.com/user-attachments/assets/069a1d0a-7cf9-42e3-b0bd-19a77457f0a6" />
 
-```text
-....
+```powershell
+net user [username] [password]
 ```
+
+```powershell
+exit
+```
+use the **exit** command to close cmd
