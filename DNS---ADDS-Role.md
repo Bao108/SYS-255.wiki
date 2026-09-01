@@ -7,3 +7,16 @@
 Select Active Directory Domain Services
 ```
 
+---
+### Post Deployment Configuration
+
+<img width="484" height="363" alt="image" src="https://github.com/user-attachments/assets/be796142-d6cf-4aae-8023-465f5777e5eb" />
+
+<img width="480" height="321" alt="image" src="https://github.com/user-attachments/assets/2db7d0f0-8c00-45e2-b47a-b25a96a8d35e" />
+
+
+---
+### DNS Manager
+
+<img width="792" height="410" alt="image" src="https://github.com/user-attachments/assets/6a3e13d6-933c-4518-a09e-dc4b08237f7e" />
+
