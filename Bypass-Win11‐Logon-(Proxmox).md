@@ -1,0 +1,20 @@
+<img width="260" height="431" alt="image" src="https://github.com/user-attachments/assets/238d8a70-c6cc-4a33-906a-e543924a54f5" />
+
+```text
+Using the Commands options select Hard Reset
+than spam any windows key
+```
+
+<img width="255" height="178" alt="image" src="https://github.com/user-attachments/assets/073edd88-11bb-422a-be52-021923046e10" />
+<img width="413" height="170" alt="image" src="https://github.com/user-attachments/assets/f8528cf0-31ca-44ee-a203-91ae8e356494" />
+
+
+```text
+Select Advanced options -> Command prompt
+```
+
+### CMD command
+
+```text
+....
+```
