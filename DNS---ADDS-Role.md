@@ -1,6 +1,9 @@
-<img width="693" height="498" alt="AD_default_choices" src="https://github.com/user-attachments/assets/566bd0bc-adcd-4edb-961e-d7f45d59162b" />
+
+<img width="503" height="354" alt="image" src="https://github.com/user-attachments/assets/15c6c996-28c8-4dfa-bf25-a953abc79381" />
+<img width="496" height="355" alt="image" src="https://github.com/user-attachments/assets/6c80c5f9-a9fa-41cb-be69-3a61f480ba20" />
+
 
 ```text
-Default configurations
+Select Active Directory Domain Services
 ```
 
