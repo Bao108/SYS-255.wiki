@@ -39,7 +39,7 @@
 <summary><strong> Lab 02 | DNS + ADDS Role  </strong></summary>
 
 
-### Post-deployment Configuration
+### ad01 Configuration
 
 - [AD DC](https://github.com/Bao108/SYS-255/wiki/DNS---ADDS-Role)
 
