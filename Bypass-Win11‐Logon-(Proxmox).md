@@ -23,6 +23,14 @@ net user [username] [password]
 ```
 
 
+<img width="403" height="28" alt="image" src="https://github.com/user-attachments/assets/295c5324-0536-45e1-8807-870bc3351745" />
+
+```powershell
+wmic logicaldisk get caption
+```
+Force the computer to search all drives for your Windows folder at once.
+
+
 <img width="282" height="37" alt="image" src="https://github.com/user-attachments/assets/56bec8b2-0de6-483a-91d5-c6dc07280a7e" />
 
 ```powershell
