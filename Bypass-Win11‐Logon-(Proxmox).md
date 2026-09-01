@@ -22,7 +22,10 @@ Select Advanced options -> Command prompt
 net user [username] [password]
 ```
 
+
+<img width="282" height="37" alt="image" src="https://github.com/user-attachments/assets/56bec8b2-0de6-483a-91d5-c6dc07280a7e" />
+
 ```powershell
-exit
+wpeutil reboot
 ```
-use the **exit** command to close cmd
+use the **wpeutil reboot** command to go back to Window's Logon
