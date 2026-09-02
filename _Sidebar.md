@@ -39,11 +39,14 @@
 <summary><strong> Lab 02 | DNS + ADDS Role  </strong></summary>
 
 
-### ad01 Configuration
+## ad01 Configuration
 
 - [AD DC](https://github.com/Bao108/SYS-255/wiki/DNS---ADDS-Role)
 
 - 
+
+### DNS Manager
+
 
 
 
