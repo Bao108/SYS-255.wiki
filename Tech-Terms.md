@@ -39,10 +39,16 @@ A - Address Record used to **resolve** a **name** to an **IPv4 address** (most c
 
 CNAME - Canonical Name Record to **alias** one name to another
 
-AAAA - 
+AAAA - Address Record used to resolve a name to an IPv6 address 
 
-PTR - 
+PTR -  A pointer that uses reverse DNS lookup (maps IP address back to Domain name)
 
-MX - 
+MX (Mail Exchange) - Records for used for emails
 
-SRV - 
+NS (Name Server) record - Provides the name of the Authoritative server within a domain
+
+SRV - A resource record that specifies hostname and port number for specific services.
+
+SOA (Start of Authority) - Records administrative information about DNS zones
+
+
