@@ -47,9 +47,9 @@
 
 ### DNS Manager
 
-- [](url)
+- [Foward Lookup Zones](https://github.com/Bao108/SYS-255/wiki/Foward-Lookup-Zone)
 
-
+- [Reverse Lookup Zones](url)
 
 ---
 </details>
