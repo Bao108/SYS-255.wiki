@@ -16,9 +16,16 @@ Select Active Directory Domain Services
 
 
 ---
-### DNS Manager (make it a sidebar section when completed)
+### DNS Manager 
 
 <img width="792" height="410" alt="image" src="https://github.com/user-attachments/assets/6a3e13d6-933c-4518-a09e-dc4b08237f7e" />
+
+```text 
+Navigate to Properties (right click on your domain) -> Forwarders -> verify IP address of DNS and FQDN Server
+---
+note. the DNS server address will change to a loop-back address
+
+```
 
 
 ---
