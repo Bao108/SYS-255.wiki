@@ -53,7 +53,7 @@
 
 ### Joining Domains
 
-- [Computer Name/Domain Changes](url)
+- [Computer Name/Domain Changes](https://github.com/Bao108/SYS-255/wiki/Computer-Name-Domain-Changes)
 
 
 ---
