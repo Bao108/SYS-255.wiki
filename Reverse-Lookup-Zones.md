@@ -1,5 +1,9 @@
 ### Reverse Lookup Zones
 
+```text
+Translates IP addresses back into human-readable domain names or hostnames
+```
+
 <img width="260" height="45" alt="image" src="https://github.com/user-attachments/assets/36874e5d-7b59-4d32-9b08-dda794237891" />
 
 ---
