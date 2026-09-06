@@ -54,7 +54,8 @@ adding New Host (A or AAAA)
 <img width="743" height="100" alt="image" src="https://github.com/user-attachments/assets/98ab6827-33bf-45a0-ac8a-02a6dfab518e" />
 
 ```text
-something
+DNS Server IP Address: 10.0.5.5
+Default Gateway: 10.0.5.2
 ```
 
 -----
