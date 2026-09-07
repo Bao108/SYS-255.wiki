@@ -14,6 +14,14 @@ Select Active Directory Domain Services
 
 <img width="480" height="321" alt="image" src="https://github.com/user-attachments/assets/2db7d0f0-8c00-45e2-b47a-b25a96a8d35e" />
 
+<img width="590" height="444" alt="image" src="https://github.com/user-attachments/assets/b78955c0-c977-4004-91e5-9aba3c5d5036" />
+
+
+
+```text
+Promote server to a DC (Domain Controller)
+```
+
 
 ---
 ### DNS Manager 
