@@ -59,5 +59,28 @@
 ---
 </details>
 
+---
+<details>
 
+<summary><strong> Lab 03 | Linux (Rocky) </strong></summary>
+
+
+## dhcp01 Configuration
+
+- []()
+
+
+### ...
+
+- []()
+
+- []()
+
+### ...
+
+- []()
+
+
+---
+</details>
 
