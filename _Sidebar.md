@@ -1,5 +1,13 @@
 # [Tech Journal](https://github.com/Bao108/SYS-255/wiki/SYS%E2%80%90255)
 
+###  Lab Environment
+
+- Proxmox
+- Windows
+- Active Directory
+- Linux
+- Pfsense
+
 ---
 <details>
 <summary><strong> Lab01 — FW & Windows Client </strong></summary>
@@ -22,16 +30,6 @@
 - [Tech Terms](https://github.com/Bao108/SYS-255/wiki/Tech-Terms)
 
 </details>
-
----
-
-###  Lab Environment
-
-- Proxmox
-- Windows
-- Active Directory
-- Pfsense
----
 
 ---
 <details>
