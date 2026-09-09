@@ -24,5 +24,11 @@ id [user]
 
 ```
 
+### SU (switch user)
+
+```bash
+sudo -i -u [user]
+```
+
 
 
