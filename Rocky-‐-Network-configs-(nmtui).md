@@ -6,3 +6,6 @@ In the terminal type nmtui (it's a networking config GUI)
 
 <img width="620" height="198" alt="image" src="https://github.com/user-attachments/assets/b0ca71a3-bb92-43df-bb3b-58eb46375113" />
 
+
+### IPv4 config + Domain
+<img width="541" height="693" alt="Screenshot 2026-09-07 201136" src="https://github.com/user-attachments/assets/153638ba-5866-4fa3-ae04-bea62b731892" />
