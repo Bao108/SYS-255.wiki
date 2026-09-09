@@ -65,7 +65,7 @@
 
 ## dhcp01 Configuration
 
-- [](https://github.com/Bao108/SYS-255/wiki/Rocky-%E2%80%90-Network-configs-(nmtui))
+- [Rocky ‐ Network configs (nmtui)](https://github.com/Bao108/SYS-255/wiki/Rocky-%E2%80%90-Network-configs-(nmtui))
 
 
 ### Users & Groups
