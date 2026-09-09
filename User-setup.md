@@ -1,0 +1,28 @@
+## Adding Users (Linux)
+
+```bash
+sudo useradd [user]
+```
+
+### Passwd for user
+
+```bash
+sudo passwd [user]
+```
+
+### Adding user to Groups
+
+```bash
+sudo usermod -aG [group-name] [user]
+
+```
+note. sudo users (admin) on rocky linux are called **wheel**
+
+### Verify User in Group
+```bash
+id [user]
+
+```
+
+
+
