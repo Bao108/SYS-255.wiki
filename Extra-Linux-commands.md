@@ -3,6 +3,12 @@
 cp [file being copied] [directory receiving the copy file]
 ```
 
+### mv (move) command
+```bash
+mv [OPTIONS] SOURCE DESTINATION
+```
+note. Used to move or rename files and directories
+
 ### Tree command
 
 ```bash
