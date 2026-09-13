@@ -74,7 +74,7 @@
 
 ### Extra Linux Commands
 
-[Extra Linux Commands](https://github.com/Bao108/SYS-255/wiki/Extra-Linux-commands)
+- [Extra Linux Commands](https://github.com/Bao108/SYS-255/wiki/Extra-Linux-commands)
 
 ---
 </details>
