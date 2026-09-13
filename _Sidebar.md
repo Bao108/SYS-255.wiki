@@ -72,6 +72,9 @@
 
 - [User-setup](https://github.com/Bao108/SYS-255/wiki/User-setup)
 
+### Extra Linux Commands
+
+[Extra Linux Commands](https://github.com/Bao108/SYS-255/wiki/Extra-Linux-commands)
 
 ---
 </details>
