@@ -15,4 +15,22 @@ note. Lists the contents of a directory
 ```bash
 who
 ```
-note. tells you who's logged into the computer right now'
+note. tells you who's logged into the computer "right now"
+
+
+### grep command
+```bash
+grep [options] "PATTERN" [file]
+```
+
+```bash
+grep "PATTERN" [file]
+```
+note. Used to find text within a specific file (look for strings, words, regex patterns)
+
+### find command
+
+```bash
+find [path] [options] [expression]
+```
+note. Looks for File metadata (name, size, permissions, date).
