@@ -30,5 +30,11 @@ id [user]
 sudo -i -u [user]
 ```
 
+### View User accounts
+
+```bash
+sudo cat /etc/passwd
+```
+note. All user accounts are listed in the /etc/passwd directory
 
 
