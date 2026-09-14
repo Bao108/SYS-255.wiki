@@ -12,4 +12,6 @@ navigate to Server Manager -> Local Server -> IE Enhanced Security Configuration
 ### Setup
 <img width="356" height="351" alt="image" src="https://github.com/user-attachments/assets/e64d14e0-f7ab-4347-9cd2-be7b7992b850" />
 
-
+```text
+Make sure to put the host-name in the Saved Session & click SAVE -> Open
+```
