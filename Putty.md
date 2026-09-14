@@ -15,3 +15,13 @@ navigate to Server Manager -> Local Server -> IE Enhanced Security Configuration
 ```text
 Make sure to put the host-name in the Saved Session & click SAVE -> Open
 ```
+---
+
+### Login
+
+```text
+Use a User 
+```
+<img width="174" height="37" alt="image" src="https://github.com/user-attachments/assets/830fc908-4d76-4511-961c-e604c3b2549b" />
+
+
