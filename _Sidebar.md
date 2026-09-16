@@ -76,6 +76,23 @@
 
 - [Extra Linux Commands](https://github.com/Bao108/SYS-255/wiki/Extra-Linux-commands)
 
----
 </details>
 
+
+---
+<details>
+<summary><strong> Lab 4 | DHCP (Rocky Linux) </strong></summary> 
+
+### PuTTY + Enhanced Explorer security configuration (IE ESC)
+
+- [PuTTY configs](https://github.com/Bao108/SYS-255/wiki/Putty)
+
+
+
+### Configure DHCP Services
+
+- [DHCP](https://github.com/Bao108/SYS-255/wiki/DHCP-(Linux-conf))
+
+
+---
+</details>
