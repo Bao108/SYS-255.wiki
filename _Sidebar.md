@@ -100,6 +100,11 @@
 - [text](url) 
 
 
+### User & Group File Permissions 
+
+- [File Permissions](url)
+
+
 ### Securing SSH 
 
 - [sshd_config](https://github.com/Bao108/SYS-255/wiki/Securing-SSH)
