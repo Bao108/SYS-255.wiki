@@ -15,6 +15,11 @@ sudo useradd -m [username]; sudo useradd -m [username]; sudo useradd -m [usernam
 sudo passwd [user]
 ```
 
+### Creating Groups
+```bash
+sudo groupadd group_name
+```
+
 ### Adding user to Groups
 
 ```bash
@@ -22,6 +27,7 @@ sudo usermod -aG [group-name] [user]
 
 ```
 note. sudo users (admin) on rocky linux are called **wheel**
+
 
 ### Verify User in Group
 ```bash
