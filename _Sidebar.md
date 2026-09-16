@@ -70,7 +70,7 @@
 
 ### Users & Groups
 
-- [User-setup](https://github.com/Bao108/SYS-255/wiki/User-setup)
+- [User-setup](https://github.com/Bao108/SYS-255/wiki/User-&-Group-setup)
 
 ### Extra Linux Commands
 
