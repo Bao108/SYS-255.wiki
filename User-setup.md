@@ -4,6 +4,11 @@
 sudo useradd [user]
 ```
 
+### Sequential Command Chaining (;) for Adding Users
+```bash
+sudo useradd -m [username]; sudo useradd -m [username]; sudo useradd -m [username]
+```
+
 ### Passwd for user
 
 ```bash
