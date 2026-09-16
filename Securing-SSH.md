@@ -20,7 +20,7 @@ Uncomment what you want to change, and always make a backup file
 
 remove the override file
 ```bash
-sudo rm /etc/ssh/sshd_config.d/01-permitrootlogin.conf
+sudo rm -f /etc/ssh/sshd_config.d/01-permitrootlogin.conf
 ```
 
 ```bash
