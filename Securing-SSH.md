@@ -38,3 +38,7 @@ note. Restarting the sshd service will apply the changes made
 ```text
 If you get access denied with the correct passwd then the root will not be able to SSH (this can also be done through PowerShell)
 ```
+
+```bash
+To view specifically SSH logs, use 'journalctl -u sshd' to query the service
+```
