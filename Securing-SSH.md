@@ -1,4 +1,4 @@
-### SSH file access
+### SSH file
 
 ```bash
 sudo nano /etc/ssh/sshd_config
@@ -33,3 +33,8 @@ note. Restarting the sshd service will apply the changes made
 ---
 
 ### Verify
+<img width="264" height="153" alt="image" src="https://github.com/user-attachments/assets/e787b373-55d8-4d67-ba1b-c8c4536c2e5b" />
+
+```text
+If you get access denied with the correct passwd then the root will not be able to SSH (this can also be done through PowerShell)
+```
