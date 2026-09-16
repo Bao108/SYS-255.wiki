@@ -102,7 +102,7 @@
 
 ### User & Group File Permissions 
 
-- [File Permissions](url)
+- [File Permissions](https://github.com/Bao108/SYS-255/wiki/Linux-File-Permissions)
 
 
 ### Securing SSH 
