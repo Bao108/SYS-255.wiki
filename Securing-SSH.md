@@ -18,7 +18,7 @@ Uncomment what you want to change, and always make a backup file
 <img width="465" height="37" alt="image" src="https://github.com/user-attachments/assets/c296cbd5-9822-4b3f-ae2d-2059063f01f8" />
 
 
-remove the override file
+remove the override file (01-permitrootlogin.conf)
 ```bash
 sudo rm -f /etc/ssh/sshd_config.d/01-permitrootlogin.conf
 ```
