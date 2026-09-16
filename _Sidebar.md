@@ -83,6 +83,8 @@
 <details>
 <summary><strong> Lab 4 | DHCP (Rocky Linux) </strong></summary> 
 
+## dhcp01 Configuration
+
 ### PuTTY + Enhanced Explorer security configuration (IE ESC)
 
 - [PuTTY configs](https://github.com/Bao108/SYS-255/wiki/Putty)
