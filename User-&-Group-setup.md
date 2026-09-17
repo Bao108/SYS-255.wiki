@@ -49,4 +49,4 @@ sudo cat /etc/passwd
 note. All user accounts are listed in the /etc/passwd directory
 
 
-[Users & Groups File permissions](https://github.com/Bao108/SYS-255/wiki/Linux-File-Permissions)
+[User & Group File permissions](https://github.com/Bao108/SYS-255/wiki/Linux-File-Permissions)
