@@ -45,7 +45,7 @@
 
 ### DNS Manager
 
-- [Foward Lookup Zones](https://github.com/Bao108/SYS-255/wiki/Foward-Lookup-Zone)
+- [Forward Lookup Zones](https://github.com/Bao108/SYS-255/wiki/Foward-Lookup-Zone)
 
 - [Reverse Lookup Zones](https://github.com/Bao108/SYS-255/wiki/Reverse-Lookup-Zones)
 
@@ -95,7 +95,7 @@
 
 - [DHCP](https://github.com/Bao108/SYS-255/wiki/DHCP-(Linux-conf))
 
-
+- [Firewall](url)
 
 ### User & Group File Permissions 
 
