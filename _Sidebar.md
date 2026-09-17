@@ -106,8 +106,8 @@
 
 - [sshd_config](https://github.com/Bao108/SYS-255/wiki/Securing-SSH)
 
-### DORA (DHCP process)
+### DORA (DHCP Handshake)
 
-- [DORA-wireshark](url)
+- [DORA-wireshark](https://github.com/Bao108/SYS-255/wiki/DORA)
 ---
 </details>
