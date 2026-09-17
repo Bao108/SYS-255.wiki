@@ -1,7 +1,9 @@
 # DORA
 
 ```text
-DORA is the 4 way DHCP handshake
+DORA is the 4-way DHCP handshake
+
+DHCP operates at the Application Layer 7 (OSI model) & uses layers 2-3 (Data-link & Network)
 ```
 
 Letter | Name | Purpose
