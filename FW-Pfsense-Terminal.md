@@ -1,4 +1,6 @@
 ```text
+First go to Hardware in Proxmox & assign the WAN and LAN BEFORE configuring it in Pfsense
+
 WAN (vtnet0) - v4: 10.0.17.104/24
 LAN (vtnet1) - v4: 10.0.5.2/24 (Default Gateway)
 ```
