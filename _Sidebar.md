@@ -12,11 +12,17 @@
 <details>
 <summary><strong> Lab01 — FW & Windows Client </strong></summary>
 
+## Pfsense Configuration
+
 ### Firewall
 
 - [FW (Pfsense) Terminal](https://github.com/Bao108/SYS-255/wiki/FW-Pfsense-Terminal)
 
 - [Pfsense GUI (fw01)](https://github.com/Bao108/SYS-255/wiki/Pfsense-GUI-fw01)
+
+---
+
+## wks01 Configuration
 
 ###  Network Configuration
 
