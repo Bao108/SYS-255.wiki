@@ -30,5 +30,6 @@ firewall-cmd --list-all
 <img width="327" height="197" alt="image" src="https://github.com/user-attachments/assets/83e91748-ad1e-4f6d-9f1e-0efa1ab36f0d" />
 
 ```text
-note. If there is a network issue, check the ntmui GUI or the dhcpd.conf file
+note. If there is a network issue, check the nmtui GUI or the dhcpd.conf file
 ```
+[ntmui GUI](https://github.com/Bao108/SYS-255/wiki/Rocky-%E2%80%90-Network-configs-(nmtui))
