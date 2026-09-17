@@ -95,7 +95,7 @@
 
 - [DHCP](https://github.com/Bao108/SYS-255/wiki/DHCP-(Linux-conf))
 
-- [Firewall](url)
+- [Firewall](https://github.com/Bao108/SYS-255/wiki/Firewall-&-services)
 
 ### User & Group File Permissions 
 
