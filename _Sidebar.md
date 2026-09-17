@@ -91,13 +91,10 @@
 
 
 
-### Configure DHCP Services
+### Configure DHCP & Firewall Services
 
 - [DHCP](https://github.com/Bao108/SYS-255/wiki/DHCP-(Linux-conf))
 
-### Firewall config ALLOW DHCP requests
-
-- [text](url) 
 
 
 ### User & Group File Permissions 
