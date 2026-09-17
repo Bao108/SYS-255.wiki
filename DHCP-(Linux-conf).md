@@ -13,6 +13,9 @@ sudo dnf update (before installing DHCP server)
 
 ---
 
-#### DHCP.conf file
+#### DHCP.conf file + lease-time conf
+<img width="335" height="162" alt="image" src="https://github.com/user-attachments/assets/4e9109c6-1186-414c-859b-c5f47bded20f" />
 
-<img width="369" height="159" alt="image" src="https://github.com/user-attachments/assets/2e0a4b66-a5f5-4543-b45f-0e225fc6fa04" />
+```bash
+note. Verify lease-time configs: cat /var/lib/dhcpd/dhpcd.leases
+```
