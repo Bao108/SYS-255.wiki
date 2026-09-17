@@ -14,7 +14,7 @@ Uncomment what you want to change, and always make a backup file
 
 ---
 
-### Check for Root override file
+### Check Root override file
 <img width="465" height="37" alt="image" src="https://github.com/user-attachments/assets/c296cbd5-9822-4b3f-ae2d-2059063f01f8" />
 
 
