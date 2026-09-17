@@ -77,7 +77,7 @@ sudo chgrp [group] [file]
 
 # setfacl
 
-## User & Group
+### User & Group
 
 ```bash
 setfacl -m u:[username]:--- [file]
