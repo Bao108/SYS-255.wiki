@@ -29,6 +29,11 @@ getfacl   | Verify access (User or Group)
 sudo chown [username] [file]
 ```
 
+### Group
+
+```bash
+sudo chown :[groupname] [file]
+```
 
 ### User + Group Owner
 ```bash
