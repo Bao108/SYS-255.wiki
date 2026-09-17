@@ -57,7 +57,7 @@ chmod 640 [file]
       │││
       ││└── Others 
       │└─── Group 
-      └──── User  
+      └──── User / Owner 
 ```
 
 ---
