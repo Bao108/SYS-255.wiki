@@ -14,10 +14,10 @@ a | All
 Command | Purpose
 --  | --
  chown | Change Owner
-chmod | Permissions (rwx): read, write, execute
+chmod |  Change Permissions (rwx): read, write, execute
 chgrp   |  Change Group Ownership 
 setfacl  | Give specific access (User or Group)
-getfacl   | Verify Permissions (User or Group)
+getfacl   | Verify access (User or Group)
 
 ---
 
