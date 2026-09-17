@@ -1,7 +1,7 @@
 # DORA
 
 ```text
-DORA is the DHCP handshake
+DORA is the 4 way DHCP handshake
 ```
 
 Letter | Name | Purpose
