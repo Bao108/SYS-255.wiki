@@ -19,3 +19,21 @@ sudo dnf update (before installing DHCP server)
 ```bash
 note. Verify lease-time configs: cat /var/lib/dhcpd/dhpcd.leases
 ```
+
+---
+
+### Enable dhcpd service
+
+```bash
+systemctl start dhcpd
+```
+
+```bash
+systemctl status dhcpd
+```
+
+```bash
+systemctl enable dhcpd
+```
+
+note. The DHCP server will not work until the firewall is enabled
