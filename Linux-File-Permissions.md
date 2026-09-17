@@ -119,3 +119,6 @@ setfacl -x g:[group] [file]
 ```bash
 getfacl [file]
 ```
+
+---
+[Creating Users & Groups](https://github.com/Bao108/SYS-255/wiki/User-&-Group-setup)
