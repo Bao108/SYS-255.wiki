@@ -36,4 +36,4 @@ systemctl status dhcpd
 systemctl enable dhcpd
 ```
 
-note. The DHCP server will not work until the [firewall](https://github.com/Bao108/SYS-255/wiki/Firewall-&-services) is enabled
+note. The DHCP server will not work until the [firewall](https://github.com/Bao108/SYS-255/wiki/Firewall-&-services) has added and enabled the service.
