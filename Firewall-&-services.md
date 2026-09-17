@@ -1,0 +1,34 @@
+# Allowing Services 
+
+
+<img width="793" height="405" alt="image" src="https://github.com/user-attachments/assets/76ef57d0-8c46-4719-8b26-45f2338dc112" />
+
+### Add dhcp service
+
+```bash
+firewall-cmd --add-service=dhcp --permanent 
+---
+
+note. Adding the --permanent flag allows the change to be enabled even when the system is rebooted
+```
+
+---
+
+### Apply Changes
+
+```bash
+firewall-cmd --reload
+```
+
+
+
+---
+
+```bash
+firewall-cmd --list-all
+```
+<img width="327" height="197" alt="image" src="https://github.com/user-attachments/assets/83e91748-ad1e-4f6d-9f1e-0efa1ab36f0d" />
+
+```text
+note. If there is a network issue, check the ntmui GUI or the dhcpd.conf file
+```
