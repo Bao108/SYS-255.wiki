@@ -41,5 +41,9 @@ When Configurations are complete, force the group policy update on the workstati
 ```
 
 ```powershell
-gpupdate /force
+gpupdate /f
+```
+
+```powershell
+gpresult /r
 ```
