@@ -34,3 +34,12 @@
 
 <img width="467" height="198" alt="image" src="https://github.com/user-attachments/assets/6c957328-f547-4c76-bc5a-4d66d59b56d5" />
 
+----
+
+```text 
+When Configurations are complete, force the group policy update on the workstation
+```
+
+```powershell
+gpupdate /force
+```
