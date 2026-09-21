@@ -24,8 +24,12 @@
 <img width="320" height="216" alt="image" src="https://github.com/user-attachments/assets/c5b8e71e-e1f0-4cec-b679-602aeb5987b9" />
 
 
-### Security Settings
+### Computer Configuration Polices
 
 <img width="628" height="422" alt="image" src="https://github.com/user-attachments/assets/455471a0-921f-4d6e-915e-6e82f60b384b" />
 
+
+#### User Configuration Polices
+
+<img width="467" height="198" alt="image" src="https://github.com/user-attachments/assets/6c957328-f547-4c76-bc5a-4d66d59b56d5" />
 
