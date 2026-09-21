@@ -115,5 +115,27 @@
 ### DORA (DHCP Handshake)
 
 - [DORA-wireshark](https://github.com/Bao108/SYS-255/wiki/DORA)
+</details>
+
+
 ---
+
+<details>
+
+<summary><strong> Lab 5| ADDS and Group Policy </strong></summary>
+
+
+## ad01 Configuration
+
+### OU (Organizational Unit)
+
+
+- [OU config](url)
+
+
+### ...
+
+---
+
+
 </details>
