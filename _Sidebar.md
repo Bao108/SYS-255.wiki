@@ -130,7 +130,7 @@
 ### OU (Organizational Unit)
 
 
-- [OU config](url)
+- [OU config](https://github.com/Bao108/SYS-255/wiki/OU-Config)
 
 
 ### ...
