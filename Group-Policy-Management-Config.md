@@ -30,7 +30,7 @@
 <img width="628" height="422" alt="image" src="https://github.com/user-attachments/assets/455471a0-921f-4d6e-915e-6e82f60b384b" />
 
 
-#### User Configuration Polices
+#### User Configuration Policies
 
 <img width="467" height="198" alt="image" src="https://github.com/user-attachments/assets/6c957328-f547-4c76-bc5a-4d66d59b56d5" />
 
@@ -41,7 +41,7 @@ When Configurations are complete, force the group policy update on the workstati
 ```
 
 ```powershell
-gpupdate /f
+gpupdate /force
 ```
 
 ```powershell
