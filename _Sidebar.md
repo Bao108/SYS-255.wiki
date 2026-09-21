@@ -133,7 +133,9 @@
 - [OU config](https://github.com/Bao108/SYS-255/wiki/OU-Config)
 
 
-### ...
+### Group Policy Management
+
+- [Group Policy Management Config](url)
 
 ---
 
