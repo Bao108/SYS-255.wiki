@@ -122,7 +122,7 @@
 
 <details>
 
-<summary><strong> Lab 5| ADDS and Group Policy </strong></summary>
+<summary><strong> Lab 5 | ADDS and Group Policy </strong></summary>
 
 
 ## ad01 Configuration
