@@ -15,6 +15,7 @@
 
 
 ### Delegation
+<img width="735" height="474" alt="image" src="https://github.com/user-attachments/assets/691d6b0e-6e2b-49e2-8ccc-1371ff025743" />
 
 
 ---
