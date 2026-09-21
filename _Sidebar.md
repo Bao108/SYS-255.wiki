@@ -135,7 +135,7 @@
 
 ### Group Policy Management
 
-- [Group Policy Management Config](url)
+- [Group Policy Management Config](https://github.com/Bao108/SYS-255/wiki/Group-Policy-Management-Config)
 
 ---
 
