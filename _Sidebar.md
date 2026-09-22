@@ -137,7 +137,21 @@
 
 - [Group Policy Management config](https://github.com/Bao108/SYS-255/wiki/Group-Policy-Management-Config)
 
----
-
 
 </details>
+
+---
+
+<details>
+<summary><strong> Lab 6 | Assessment </strong></summary>
+
+### Environment Configurations
+
+- [Environment Configs](https://github.com/Bao108/SYS-255/wiki/Network-Diagram_1_SYS255-(Assessment))
+
+---
+
+</details>
+
+
+
