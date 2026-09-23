@@ -25,7 +25,7 @@ Purpose: Just a client
 ```
 
 When setting up the pfSense wizard, scroll down to step 4 and for 
-RFC1918 Networks: Uncheck "Block private networks from entering via WAN"
+RFC1918 Networks: Uncheck "Block private networks from entering via WAN" and enter the WAN upstream gateway IP
 
 
 
