@@ -1,9 +1,8 @@
 # Network Diagram 
 ---
 
-Fix the diagram and add the upstream gateway: 10.0.17.2
+<img width="1122" height="672" alt="image" src="https://github.com/user-attachments/assets/02c7f77e-ff22-4ec2-8f03-78b1ed4b7a5c" />
 
-<img width="964" height="642" alt="image" src="https://github.com/user-attachments/assets/9c6b3111-9fae-4116-94ec-c7bbd4d0a45b" />
 
 
 ---
