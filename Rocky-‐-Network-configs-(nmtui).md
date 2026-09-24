@@ -16,3 +16,13 @@ In the terminal, type nmtui (it's a networking config GUI)
 ### IPv4 config + Domain Search
 <img width="541" height="693" alt="Screenshot 2026-09-07 201136" src="https://github.com/user-attachments/assets/153638ba-5866-4fa3-ae04-bea62b731892" />
 
+
+```text
+Apply Changes:
+
+sudo systemdctl restart NetworkManager
+
+realm discover [domain name]
+
+realm join [domain name]
+```
