@@ -21,8 +21,4 @@ In the terminal, type nmtui (it's a networking config GUI)
 Apply Changes:
 
 sudo systemctl restart NetworkManager
-
-realm discover [domain name]
-
-realm join [domain name]
 ```
