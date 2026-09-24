@@ -20,7 +20,7 @@ In the terminal, type nmtui (it's a networking config GUI)
 ```text
 Apply Changes:
 
-sudo systemdctl restart NetworkManager
+sudo systemctl restart NetworkManager
 
 realm discover [domain name]
 
