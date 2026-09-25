@@ -1,8 +1,7 @@
 # Network Diagram 
 ---
 
-<img width="1122" height="672" alt="image" src="https://github.com/user-attachments/assets/02c7f77e-ff22-4ec2-8f03-78b1ed4b7a5c" />
-
+<img width="1099" height="673" alt="image" src="https://github.com/user-attachments/assets/fb7ce130-5f66-45a1-9f08-2df62fe59cea" />
 
 
 ---
