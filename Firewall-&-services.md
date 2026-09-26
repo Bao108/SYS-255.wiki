@@ -31,6 +31,9 @@ firewall-cmd --list-all
 
 ```text
 note. If there is a network issue, check the nmtui GUI or the dhcpd.conf file
+
+
+sudo dhcpd -t -cf /etc/dhcp/dhcpd.conf
 ```
 [ntmui GUI](https://github.com/Bao108/SYS-255/wiki/Rocky-%E2%80%90-Network-configs-(nmtui))
 
