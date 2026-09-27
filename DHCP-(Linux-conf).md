@@ -1,6 +1,9 @@
 ### Installing DHCP on Linux
 
 ```text
+sudo dnf upgrade
+
+
 sudo dnf update (before installing DHCP server)
 ```
 <img width="219" height="27" alt="image" src="https://github.com/user-attachments/assets/6d217c09-da46-43d3-a821-4660f1569610" />
