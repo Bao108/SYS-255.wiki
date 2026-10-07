@@ -4,3 +4,9 @@ Start-Process powershell -Credential (Get-Credential)
 netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes
 
 Configure-SMremoting.exe -Enable
+
+
+<img width="679" height="560" alt="image" src="https://github.com/user-attachments/assets/64d53708-7f84-4403-832f-9b2b447c6461" />
+
+
+<img width="654" height="428" alt="image" src="https://github.com/user-attachments/assets/93381c0d-44cc-45ad-b03e-b8ff7b1e201f" />
