@@ -12,3 +12,9 @@ Configure-SMremoting.exe -Enable
 <img width="654" height="428" alt="image" src="https://github.com/user-attachments/assets/93381c0d-44cc-45ad-b03e-b8ff7b1e201f" />
 
 <img width="544" height="363" alt="image" src="https://github.com/user-attachments/assets/dba4e289-f096-48fe-b2a5-41be3c1435a9" />
+
+----
+
+GPO portion
+<img width="631" height="584" alt="image" src="https://github.com/user-attachments/assets/08a3a326-a57a-4222-a4cc-318943be8eb8" />
+
