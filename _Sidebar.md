@@ -158,7 +158,7 @@
 
 ### FS01 - Windows Core
 
-[File Server Configs](url)
+- [File Server Configs](https://github.com/Bao108/SYS-255/wiki/Windows-Core-(File-server))
 
 </details>
 
