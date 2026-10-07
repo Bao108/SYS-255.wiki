@@ -149,9 +149,17 @@
 
 - [Environment Configs](https://github.com/Bao108/SYS-255/wiki/Network-Diagram_1_SYS255-(Assessment))
 
+</details>
+
 ---
+
+<details>
+<summary><strong> Lab 7 | Server Core / Remote Administrator Tools </strong></summary>
+
+### FS01 - Windows Core
+
+[File Server Configs](url)
 
 </details>
 
-
-
+---
