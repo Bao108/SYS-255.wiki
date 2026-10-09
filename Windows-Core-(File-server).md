@@ -30,3 +30,7 @@ Configure-SMremoting.exe -Enable
 
 <img width="479" height="352" alt="image" src="https://github.com/user-attachments/assets/544ccccc-824f-4f12-b93a-b6a96287ea6c" />
 
+```text
+gpresult /scope user
+```
+
