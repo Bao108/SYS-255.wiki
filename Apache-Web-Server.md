@@ -6,3 +6,4 @@
 <img width="804" height="289" alt="image" src="https://github.com/user-attachments/assets/9c0cb174-2ad6-4964-8183-8dc9f78e0445" />
 
 - sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
+-realm join --user=your-domain-admin-username@YOURDOMAIN.LOCAL YOURDOMAIN.LOCAL
