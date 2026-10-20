@@ -7,3 +7,9 @@
 
 - sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
 -realm join --user=your-domain-admin-username@YOURDOMAIN.LOCAL YOURDOMAIN.LOCAL
+
+
+
+firewall-cmd --add-port=80/tcp --permanent
+firewall-cmd --add-port=443/tcp --permanent
+firewall-cmd --reload
