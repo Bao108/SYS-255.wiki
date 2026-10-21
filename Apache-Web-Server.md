@@ -1,16 +1,26 @@
-Once changes are applied in nmtui
+## Apache Installation
 
--  nmcli connection reload
+_note. The reason it's httpd instead of apache or apache2 is because Rocky linux is an RHEL system_
 
-```text
-This allows the connection to restart if you change the ip address and it doesn't show the change after ip addr command 
-```
+- sudo dnf install httpd
+
+- systemctl enable httpd
+
+- systemctl start httpd
+
+Navigate to ``` /var/www/html/ ``` 
+
+In this directory use ```touch``` to create a file for your webpage and write to it. (**Don't forget to restart the service and refresh the browser, when changes are made**)
 
 ---
 
-## Apache Installation
+### PHP Installation
 
-- 
+- yum install -y php
+
+```text
+using '-y' just means you're saying yes to everything it needs to install, skips the prompt that wants confirmation since it's with the command.
+```
 
 ---
 ### Firewall rules
