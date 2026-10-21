@@ -169,7 +169,13 @@
 
 ### WEB01 - Apache (Rocky Linux)
 
-- [Apache Web Server](https://github.com/Bao108/SYS-255/wiki/Apache-Web-Server)
+- [Apache setup](https://github.com/Bao108/SYS-255/wiki/Apache-Web-Server)
+
+---
+
+## Domain Joining (realm)
+
+- [realm guide](https://github.com/Bao108/SYS-255/wiki/Realm-(Domain-Joining))
 
 </details>
 
