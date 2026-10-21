@@ -163,3 +163,14 @@
 </details>
 
 ---
+
+<details>
+<summary><strong> Lab 8 | Apache Lab </strong></summary>
+
+### WEB01 - Apache (Rocky Linux)
+
+- [Apache Web Server](https://github.com/Bao108/SYS-255/wiki/Apache-Web-Server)
+
+</details>
+
+---
