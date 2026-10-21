@@ -2,11 +2,17 @@
 
 _note. The reason it's httpd instead of apache or apache2 is because Rocky linux is an RHEL system_
 
-- sudo dnf install httpd
+```text
+sudo dnf install httpd
+```
 
-- systemctl enable httpd
+```text
+systemctl enable httpd
+```
 
-- systemctl start httpd
+```text
+systemctl start httpd
+```
 
 Navigate to ``` /var/www/html/ ``` 
 
