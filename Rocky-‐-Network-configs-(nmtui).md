@@ -22,3 +22,11 @@ Apply Changes:
 
 sudo systemctl restart NetworkManager
 ```
+or
+
+```text
+nmcli connection reload
+
+```
+
+This allows the connection to restart if you change the ip address and it doesn't show the change after ip addr command 
