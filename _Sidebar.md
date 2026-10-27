@@ -180,3 +180,12 @@
 </details>
 
 ---
+
+<details>
+<summary><strong> Lab 9 | Bash Scripting </strong></summary>
+
+-[Bash]()
+
+</details>
+
+---
