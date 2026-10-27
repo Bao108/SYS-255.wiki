@@ -184,7 +184,7 @@
 <details>
 <summary><strong> Lab 9 | Bash Scripting </strong></summary>
 
--[Bash]()
+- ### [Bash](https://github.com/Bao108/SYS-255/wiki/Lab-09-%E2%80%90-Bash-Scripting)
 
 </details>
 
