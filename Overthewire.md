@@ -66,4 +66,4 @@ bandit19: KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI (used ls -l | ./bandit20-do cat /etc/
 
 bandit20: 4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA (used )
 
-bandit21: 
+bandit21: bW9kBv5WC3P4yoDyf12LSdGuNz5ka6hY
