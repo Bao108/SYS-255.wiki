@@ -55,10 +55,10 @@ bandit15: pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7 (used cat /etc/bandit_pass/bandit15 |
 
 bandit16: kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V (used nmap -sV -p 31000-32000 localhost | cat /etc/bandit_pass/bandit16 | openssl s_client -connect localhost:31790 -quiet | nano bandit17.key |chmod 600 bandit17.key |ssh -i bandit17.key bandit17@bandit.labs.overthewire.org -p 2220 | cat /etc/bandit_pass/bandit17)
 
-bandit17:  pWXMAZoxGC8JmDMfmT5MGEsobMM3vnj2 (used )
+bandit17:  pWXMAZoxGC8JmDMfmT5MGEsobMM3vnj2 (used diff --normal passwords.old passwords.new)
 
 
-bandit18:
+bandit18: OQxXZjELndr90zuhOTDYBEomI0SZITXI (used )
 
 
 bandit19:
