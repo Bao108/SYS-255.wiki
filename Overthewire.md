@@ -64,6 +64,6 @@ bandit18: OQxXZjELndr90zuhOTDYBEomI0SZITXI (used ssh bandit18@bandit.labs.overth
 bandit19: KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI (used ls -l | ./bandit20-do cat /etc/bandit_pass/bandit20)
 
 
-bandit20: 4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA (used )
+bandit20: 4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA (used cat /etc/bandit_pass/bandit20 | nc -l -p 41234 | ./suconnect 3333)
 
 bandit21: bW9kBv5WC3P4yoDyf12LSdGuNz5ka6hY
