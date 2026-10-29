@@ -61,7 +61,7 @@ bandit17:  pWXMAZoxGC8JmDMfmT5MGEsobMM3vnj2 (used diff --normal passwords.old pa
 bandit18: OQxXZjELndr90zuhOTDYBEomI0SZITXI (used ssh bandit18@bandit.labs.overthewire.org -p 2220 cat readme)
 
 
-bandit19:
+bandit19: KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI (used )
 
 
 bandit20:
