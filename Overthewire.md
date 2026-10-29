@@ -58,7 +58,7 @@ bandit16: kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V (used nmap -sV -p 31000-32000 localho
 bandit17:  pWXMAZoxGC8JmDMfmT5MGEsobMM3vnj2 (used diff --normal passwords.old passwords.new)
 
 
-bandit18: OQxXZjELndr90zuhOTDYBEomI0SZITXI (used )
+bandit18: OQxXZjELndr90zuhOTDYBEomI0SZITXI (used ssh bandit18@bandit.labs.overthewire.org -p 2220 cat readme)
 
 
 bandit19:
