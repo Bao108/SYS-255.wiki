@@ -82,6 +82,9 @@ nslookup script a condition using a sequence with a range from 1 to 254 for a sp
 ## Interactive script (nmap)
 
 [Read](https://linuxize.com/post/bash-read/)
+
+
+
 [Additional 'Read' resource](https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html)
 
 Nmap user interactive script named netmap prompts the user to enter any flag of their choosing and then prompts for the IP address to scan. Shows the user, once the options are input, that the scan has processed the options and outputs the information from the quick scan using “nmap -F 10.0.5.0/24”
