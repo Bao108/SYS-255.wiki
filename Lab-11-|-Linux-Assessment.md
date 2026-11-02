@@ -40,8 +40,37 @@ In the DNS Manager on the Windows server, configure the IP address in DNS lookup
 [Reverse Lookup Zones PTR](https://github.com/Bao108/SYS-255/wiki/Reverse-Lookup-Zones)
 
 ---
+## Domain Joining (Automated)
+
+```bash
+
+#!/bin/bash
+
+# Install AD packages
+sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd adcli krb5-workstation
+
+# Start time synchronization
+sudo systemctl enable --now chronyd
+
+# Ask for domain information
+read -p "Enter your domain: " DOMAIN
+read -p "Enter your AD username: " USER
+
+# Discover the domain
+sudo realm discover "$DOMAIN"
+
+# Join the domain
+sudo realm join --user="$USER" "$DOMAIN"
+
+# Check domain membership
+realm list
+
+echo "Domain join process completed!"
 
 
+```
+
+---
 ## CMS (content management software) 
 
 ### Installation
