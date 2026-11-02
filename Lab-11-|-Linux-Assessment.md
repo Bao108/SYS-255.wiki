@@ -40,7 +40,9 @@ In the DNS Manager on the Windows server, configure the IP address in DNS lookup
 [Reverse Lookup Zones PTR](https://github.com/Bao108/SYS-255/wiki/Reverse-Lookup-Zones)
 
 ---
-## Domain Joining (Automated)
+## Domain Joining 
+
+(Automated with Bash) 
 
 ```bash
 
@@ -56,7 +58,7 @@ sudo systemctl enable --now chronyd
 read -p "Enter your domain: " DOMAIN
 read -p "Enter your AD username: " USER
 
-# Discover the domain
+# Discover the domain 
 sudo realm discover "$DOMAIN"
 
 # Join the domain
@@ -66,8 +68,6 @@ sudo realm join --user="$USER" "$DOMAIN"
 realm list
 
 echo "Domain join process completed!"
-
-
 ```
 
 ---
