@@ -33,8 +33,14 @@ Search Domains: ethan.local
 ```
 
 ```text
-[PTR](url)
+In the DNS Manager on the Windows server, configure the IP address in DNS lookup zones
 ```
+[Forward Lookup Zones PTR](https://github.com/Bao108/SYS-255/wiki/Foward-Lookup-Zone)
+
+[Reverse Lookup Zones PTR](https://github.com/Bao108/SYS-255/wiki/Reverse-Lookup-Zones)
+
+---
+
 
 ## CMS (content management software) 
 
