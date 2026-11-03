@@ -115,6 +115,16 @@ echo "Domain join process completed!"
 ```
 
 ---
+## Web service Installation (HTTP)
+
+```bash
+#!/bin/bash
+
+
+```
+
+
+---
 ## CMS (content management software) 
 
 ### Installation
