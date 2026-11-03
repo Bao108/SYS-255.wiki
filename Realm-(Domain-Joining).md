@@ -9,10 +9,18 @@
 ```text
 sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
 ```
+---
+
+(Joining AD)
+```text 
+sudo yum install -y realmd sssd adcli samba-common oddjob
+```
+---
 
 ```text
 realm join --user=your-domain-admin-username@YOURDOMAIN.LOCAL YOURDOMAIN.LOCAL
 ```
+---
 
 ```text
 realm list
