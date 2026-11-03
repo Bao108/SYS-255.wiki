@@ -87,20 +87,26 @@ In the DNS Manager on the Windows server, configure the IP address in DNS lookup
 #!/bin/bash
 
 # Install AD packages
-sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd adcli krb5-workstation
+
+sudo dnf clean all
+
+sudo dnf makecache 
+
+sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir adcli sssd  
 
 # Start time synchronization
 sudo systemctl enable --now chronyd
 
 # Ask for domain information
 read -p "Enter your domain: " DOMAIN
-read -p "Enter your AD username: " USER
+DOMAIN="${DOMAIN^^}"
+read -p "Enter your AD username: " ADUSER
 
 # Discover the domain 
 sudo realm discover "$DOMAIN"
 
 # Join the domain
-sudo realm join --user="$USER" "$DOMAIN"
+sudo realm join --user="$ADUSER" "$DOMAIN"
 
 # Check domain membership
 realm list
