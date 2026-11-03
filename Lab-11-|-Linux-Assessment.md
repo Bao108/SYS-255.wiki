@@ -3,7 +3,7 @@
 ```text
 Blog01-ethan
 ```
-## Creating User 
+## Creating User (Bash script)
 
 ```bash
 #!/bin/bash
