@@ -115,7 +115,7 @@ echo "Domain join process completed!"
 ```
 
 ---
-## Web service (HTTP)
+## Nginx
 
 ```bash
 #!/bin/bash
