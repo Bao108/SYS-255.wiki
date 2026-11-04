@@ -115,13 +115,34 @@ echo "Domain join process completed!"
 ```
 
 ---
-## Web service Installation (HTTP)
+## Web service (HTTP)
 
 ```bash
 #!/bin/bash
 
 
 ```
+
+---
+## SQL Server
+
+```bash
+#!/bin/bash
+
+```
+
+
+This command opens the MySQL command-line interface and asks for the root password
+
+```text
+sudo mysql -u root -p 
+```
+
+
+
+---
+## 
+
 
 
 ---
