@@ -138,6 +138,7 @@ This command opens the MySQL command-line interface and asks for the root passwo
 sudo mysql -u root -p 
 ```
 
+fix script to hardcode username instead of using ghostuser as default
 
 
 ---
