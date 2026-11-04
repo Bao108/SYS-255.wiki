@@ -170,3 +170,5 @@ cd /var/www/ghost
 ghost doctor (checks for errors)
 
 ghost install
+
+use microsft edge
