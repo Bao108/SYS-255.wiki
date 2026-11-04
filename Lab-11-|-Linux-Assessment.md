@@ -132,7 +132,8 @@ server {
 }
 
 ```
-
+sudo nginx -t
+sudo systemctl reload nginx
 ---
 ## SQL Server
 
