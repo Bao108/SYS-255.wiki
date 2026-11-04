@@ -150,7 +150,12 @@ fix script to hardcode username instead of using ghostuser as default
 
 
 ---
-## CMS (content management software) 
+## CMS (content management software | Ghost |) 
 
 ### Installation
 
+cd /var/www/ghost
+
+ghost doctor (checks for errors)
+
+ghost install
