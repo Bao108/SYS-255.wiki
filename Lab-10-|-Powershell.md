@@ -96,3 +96,5 @@ Get- command prints details
 ```
 Troubleshooting
 ```
+<img width="823" height="52" alt="image" src="https://github.com/user-attachments/assets/d9623605-deab-4bce-83a9-be5370f3d232" />
+
