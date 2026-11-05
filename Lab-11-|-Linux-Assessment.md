@@ -12,12 +12,16 @@ Blog01-ethan
 used to transfer data to or from a network server
 ```
 
-Github syntax
+---
 
 ```text
 Needs an internet connection to work; also use chmod +x
 with the files for execute permissions
 ```
+
+---
+
+Github syntax
 
 
 ```bash
