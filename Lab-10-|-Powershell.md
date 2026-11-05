@@ -45,4 +45,9 @@ Ping each server in the list one time (ping -n [number])
 Two parameters: the DNS response Type and a file with a list of hosts.
 ```
 
+<img width="824" height="537" alt="image" src="https://github.com/user-attachments/assets/8395907b-d6dc-4626-95c2-e3ae99e6e696" />
+
+---
+
+##
 
