@@ -14,6 +14,12 @@ used to transfer data to or from a network server
 
 Github syntax
 
+```text
+Needs an internet connection to work; also use chmod +x
+with the files for execute permissions
+```
+
+
 ```bash
 curl -O https://raw.githubusercontent.com/Bao108/SYS-255/refs/heads/main/[file]
 ```
