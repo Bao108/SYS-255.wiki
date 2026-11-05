@@ -147,6 +147,11 @@ echo "Domain join process completed!"
 
 ### Installation
 
+[Grav Script](https://github.com/Bao108/SYS-255/tree/main/CMD)
+
+- logging in as admin http://[IP Address]/admin
+
+- email to use ethan@ethan.local
 
 
-use microsft edge
+_ Note. use microsft edge_
