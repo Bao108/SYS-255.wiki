@@ -15,7 +15,7 @@ used to transfer data to or from a network server
 ---
 
 ```text
-Needs an internet connection to work; also use chmod +x
+Internet connection is required; also use chmod +x
 with the files for execute permissions
 ```
 
