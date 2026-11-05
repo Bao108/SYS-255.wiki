@@ -35,4 +35,5 @@ This command allows .ps1 scripts to be executed.
 Ping each server in the list one time
 ```
 
+<img width="784" height="533" alt="image" src="https://github.com/user-attachments/assets/087b7526-caca-43ad-b749-f8f7705f3bf3" />
 
