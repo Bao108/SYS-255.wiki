@@ -81,7 +81,13 @@ A collection of statements or expressions that can be used as a single unit. The
 
 ## User & Group Join Script
 
-...
+```
+Read-Host: prompts the user
+
+Write-Host: prints what's written
+
+Get- command prints details
+```
 
 ---
 
