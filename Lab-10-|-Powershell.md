@@ -39,4 +39,10 @@ Ping each server in the list one time (ping -n [number])
 
 ---
 
-## DNS response Type and a file with host
+## DNS response Type script
+
+```text
+Two parameters: the DNS response Type and a file with a list of hosts.
+```
+
+
