@@ -32,8 +32,11 @@ This command allows .ps1 scripts to be executed.
 ## Ping Script
 
 ```text
-Ping each server in the list one time
+Ping each server in the list one time (ping -n [number])
 ```
 
 <img width="784" height="533" alt="image" src="https://github.com/user-attachments/assets/087b7526-caca-43ad-b749-f8f7705f3bf3" />
 
+---
+
+## DNS response Type and a file with host
