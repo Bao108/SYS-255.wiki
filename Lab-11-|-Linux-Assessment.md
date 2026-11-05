@@ -3,6 +3,30 @@
 ```text
 Blog01-ethan
 ```
+
+## Client URL 
+
+**curl**
+
+```text
+used to transfer data to or from a network server
+```
+
+Github syntax
+
+```bash
+curl -O https://raw.githubusercontent.com/Bao108/SYS-255/refs/heads/main/[file]
+```
+---
+
+if the file is in a **folder** within github than the folder gets appended to the file path
+
+```text
+curl -O https://raw.githubusercontent.com/Bao108/SYS-255/refs/heads/main/[folder]/[filename]
+```
+
+---
+
 ## Creating User (Bash script)
 
 ```bash
@@ -114,33 +138,6 @@ realm list
 
 echo "Domain join process completed!"
 ```
-
----
-##
-
-
----
-## 
-
-
-
-```bash
-#!/bin/bash
-
-```
-
-
-
-
-
-
----
-## 
-
-```bash
-...
-```
-
 
 ---
 ## CMS (content management software | Grav |) 
