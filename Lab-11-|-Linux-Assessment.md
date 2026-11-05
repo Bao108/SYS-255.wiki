@@ -25,14 +25,14 @@ Github syntax
 
 
 ```bash
-curl -O https://raw.githubusercontent.com/Bao108/SYS-255/refs/heads/main/[file]
+curl -L -O https://raw.githubusercontent.com/Bao108/SYS-255/refs/heads/main/[file]
 ```
 ---
 
 if the file is in a **folder** within github than the folder gets appended to the file path
 
 ```text
-curl -O https://raw.githubusercontent.com/Bao108/SYS-255/refs/heads/main/[folder]/[filename]
+curl -L -O https://raw.githubusercontent.com/Bao108/SYS-255/refs/heads/main/[folder]/[filename]
 ```
 
 ---
