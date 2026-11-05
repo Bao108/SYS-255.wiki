@@ -142,9 +142,13 @@ echo "Domain join process completed!"
 ---
 ## CMS (content management software | Grav |) 
 
-### Installation
+### Installation 
 
 [Grav Script](https://github.com/Bao108/SYS-255/tree/main/CMD)
+
+```text
+Script includes firewall allow rules, HTTP, PHP, & Grav install
+```
 
 - logging in as admin http://[IP Address]/admin
 
