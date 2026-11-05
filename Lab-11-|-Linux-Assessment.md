@@ -81,7 +81,7 @@ In the DNS Manager on the Windows server, configure the IP address in DNS lookup
 ---
 ## Domain Joining 
 
-(Automated with Bash) 
+[domain](https://github.com/Bao108/SYS-255/blob/main/domain.sh) 
 
 ```bash
 
