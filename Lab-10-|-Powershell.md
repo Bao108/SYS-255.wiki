@@ -68,6 +68,7 @@ Invoke
 
 Used to run commands or scripts on local or remote computers. 
 It allows you to execute tasks across multiple machines.
+Remember to use it outside of remote PSSessions
 ```
 
 ```text
@@ -86,7 +87,7 @@ Read-Host: prompts the user
 
 Write-Host: prints what's written
 
-Get- command prints details
+Get-[Command] prints details
 ```
 
 ---
@@ -96,5 +97,21 @@ Get- command prints details
 ```
 Troubleshooting
 ```
-<img width="823" height="52" alt="image" src="https://github.com/user-attachments/assets/d9623605-deab-4bce-83a9-be5370f3d232" />
+- Use a startup script to allow admin access to use PowerShell as admin
+
+- Everything is case-sensitive 
+
+- Enable & Set Firewall rule (wks02)
+
+<img width="636" height="27" alt="image" src="https://github.com/user-attachments/assets/9156e9b9-dedc-4693-8ffe-12f7ca5eb4f3" />
+
+---
+
+- WinRM runs on -p 5985 by default
+
+- Test connection from Windows server to workstation
+
+
+<img width="484" height="146" alt="image" src="https://github.com/user-attachments/assets/1ab49db9-8f4a-43e1-92a0-0bf8f3900d6e" />
+
 
