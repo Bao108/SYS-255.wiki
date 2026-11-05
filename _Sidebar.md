@@ -204,7 +204,7 @@
 
 <summary><strong> Lab 11 | Linux Assessment </strong></summary>
 
-- ### [Web server | Blog | ]()
+- ### [Web server | Blog | ](https://github.com/Bao108/SYS-255/wiki/Lab-11-%7C-Linux-Assessment)
 
 </details>
 
