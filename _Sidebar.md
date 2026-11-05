@@ -189,3 +189,23 @@
 </details>
 
 ---
+
+<details>
+
+<summary><strong> Lab 10 | Powershell Scripting </strong></summary>
+
+- ### [Powershell](https://github.com/Bao108/SYS-255/wiki/Lab-10-%7C-Powershell)
+
+</details>
+
+---
+
+<details>
+
+<summary><strong> Lab 11 | Linux Assessment </strong></summary>
+
+- ### [Web server | Blog | ]()
+
+</details>
+
+---
