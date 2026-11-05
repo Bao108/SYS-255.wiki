@@ -49,5 +49,44 @@ Two parameters: the DNS response Type and a file with a list of hosts.
 
 ---
 
-##
+## PSSession
 
+```
+This acts like SSH almost
+It allows me to remotely
+use computers like the ones in my AD
+```
+
+<img width="578" height="325" alt="image" src="https://github.com/user-attachments/assets/f602c73a-e61a-4407-a31d-831a373e65f3" />
+
+---
+
+## Invoke command & Script Block
+
+```text
+Invoke
+
+Used to run commands or scripts on local or remote computers. 
+It allows you to execute tasks across multiple machines.
+```
+
+```text
+Script Block
+
+A collection of statements or expressions that can be used as a single unit. The collection of statements can be enclosed in braces ({}) like a list (array).
+```
+<img width="642" height="96" alt="image" src="https://github.com/user-attachments/assets/2ff8d7ab-bea6-4add-b25f-07fc6971bec3" />
+
+---
+
+## User & Group Join Script
+
+...
+
+---
+
+## PS-Remoting & Firewall
+
+```
+Troubleshooting
+```
