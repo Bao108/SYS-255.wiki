@@ -51,7 +51,7 @@ Hardware -> add -> network device -> LAN (bridged)
 
 **nmtui** (network config GUI)
 
-[Script for nmtui]()
+[Script for nmtui](https://github.com/Bao108/SYS-255/blob/main/network.sh)
 
 <img width="534" height="300" alt="image" src="https://github.com/user-attachments/assets/a90bed31-a93c-46d5-9036-acdcf985f2dd" />
 
