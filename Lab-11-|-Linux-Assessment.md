@@ -150,5 +150,4 @@ echo "Domain join process completed!"
 
 - email to use ethan@ethan.local
 
-
-_ Note. use microsft edge_
+**Note.** Any web browser can be used, but don't recommend Internet Explorer.
